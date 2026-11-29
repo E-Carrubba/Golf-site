@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scorecard - Golf</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>Golf</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="swings.html">Swings</a></li>
+        <li><a href="scorecard.html" class="active">Scorecard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Score Tracker</h2>
+      <p>Use this page to add up a round. Choose 9 or 18 holes, enter the par for each hole if you need to change it, then type in your strokes. The page will total your score and tell you if you were over or under par.</p>
+      <p>You can save the round in this browser and load it later. It only stays on this device.</p>
+
+      <p>
+        <label for="holeCount">Number of holes:</label>
+        <select id="holeCount">
+          <option value="9">9 holes</option>
+          <option value="18" selected>18 holes</option>
+        </select>
+      </p>
+
+      <div id="scoreWrap">
+        <table id="scoreTable">
+          <thead>
+            <tr>
+              <th>Hole</th>
+              <th>Par</th>
+              <th>Strokes</th>
+            </tr>
+          </thead>
+          <tbody id="scoreBody">
+          </tbody>
+        </table>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="calcBtn">Total My Score</button>
+        <button type="button" id="saveBtn">Save Round</button>
+        <button type="button" id="loadBtn">Load Saved Round</button>
+        <button type="button" id="clearBtn">Clear</button>
+      </div>
+
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Evan Carrubba &copy; 2026</p>
+    <p>All photos and videos taken by me and my friends.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
